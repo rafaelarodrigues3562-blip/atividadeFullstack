@@ -1,0 +1,7 @@
+-projeto de controle de versões
+responsavel: rafaela rodrigues de brito 
+Curso: programador fullStack 
+- levantamento de requisitos 
+- desenvolvimento
+- testes 
+ 
